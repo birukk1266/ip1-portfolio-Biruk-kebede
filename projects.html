@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biruk Kebede | Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Biruk<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <h1 class="page-title">My Projects</h1>
+    <p class="page-subtitle">A selection of academic and personal systems I have built. Filter by category below.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="cpp">C++</button>
+      <button class="filter-btn" data-filter="database">Database</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Project 1 -->
+      <article class="project-card" data-category="cpp">
+        <div class="img-placeholder landscape">
+          <img src="images/census-system.jpg" alt="Population Census Data System" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/census-system.jpg</code></span>
+        </div>
+        <div class="project-body">
+          <span class="badge">C++ &middot; 2nd Year</span>
+          <h3>Population Census Data Collection System</h3>
+          <p>
+            A C++ system designed to guide the collection, validation, storage, and summary reporting
+            of population census records using structures, pointers, and file handling.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card" data-category="database">
+        <div class="img-placeholder landscape">
+          <img src="images/library-system.jpg" alt="Library Management System" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/library-system.jpg</code></span>
+        </div>
+        <div class="project-body">
+          <span class="badge">SQL / MySQL &middot; Database</span>
+          <h3>Library Management System</h3>
+          <p>
+            A relational database system for managing books, members, borrowing/returning transactions,
+            and overdue tracking with normalized tables and optimized queries.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card" data-category="web">
+        <div class="img-placeholder landscape">
+          <img src="images/web-management.jpg" alt="Web-Based Resource & Management System" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/web-management.jpg</code></span>
+        </div>
+        <div class="project-body">
+          <span class="badge">HTML / CSS / JS &middot; Current</span>
+          <h3>Web-Based Resource &amp; Management System</h3>
+          <p>
+            An ongoing web platform for organizing resources, tracking actions, and streamlining
+            administrative management workflows through a responsive browser interface.
+          </p>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card" data-category="database">
+        <div class="img-placeholder landscape">
+          <img src="images/student-registration.jpg" alt="Student Registration System" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/student-registration.jpg</code></span>
+        </div>
+        <div class="project-body">
+          <span class="badge">System Design &middot; Database</span>
+          <h3>Student Registration System Design</h3>
+          <p>
+            A modeled student registration system tailored for St. Mary's University workflows,
+            covering enrollment records, course allocation, and relational integrity.
+          </p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Biruk Kebede &middot; St. Mary's University, Addis Ababa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
