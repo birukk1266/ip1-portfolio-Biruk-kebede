@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biruk Kebede | About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Biruk<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <h1 class="page-title">About Me</h1>
+
+    <section class="about-grid">
+      <div class="about-image">
+        <!-- Replace images/about.jpg with your own photo later -->
+        <div class="img-placeholder portrait">
+          <img src="images/about.jpg" alt="Biruk studying computer science" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/about.jpg</code></span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h2>My Journey</h2>
+        <p>
+          I am <strong>Biruk Kebede</strong>, a third-year Computer Science student at
+          <strong>St. Mary's University</strong> in Addis Ababa, Ethiopia. Throughout my degree, I have
+          worked across multiple areas of computing—turning classroom theory into functional software systems.
+        </p>
+        <p>
+          In my second year, I built a <strong>Population Census Data Collection System</strong> using C++.
+          In my database coursework, I developed a <strong>Library Management System</strong> along with other
+          SQL/MySQL projects. Currently, I am focused on building <strong>web-based resource and management
+          systems</strong> using modern web standards.
+        </p>
+
+        <h3>Technical Skills</h3>
+        <div class="skills-list">
+          <span class="skill-tag">C / C++</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3 (Flexbox &amp; Grid)</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">SQL &amp; MySQL</span>
+          <span class="skill-tag">8086 Assembly</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section">
+      <h2 class="section-title">Academic Highlights</h2>
+      <div class="table-wrapper">
+        <table class="info-table">
+          <thead>
+            <tr>
+              <th>Stage</th>
+              <th>Focus Area</th>
+              <th>Key Work</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2nd Year</td>
+              <td>Programming Fundamentals (C++)</td>
+              <td>Population Census Data Collection System</td>
+            </tr>
+            <tr>
+              <td>2nd–3rd Year</td>
+              <td>Database Systems (SQL / MySQL)</td>
+              <td>Library Management System, Triggers &amp; Transactions</td>
+            </tr>
+            <tr>
+              <td>3rd Year (Current)</td>
+              <td>Web &amp; Software Systems</td>
+              <td>Web-Based Resource &amp; Management Systems</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Biruk Kebede &middot; St. Mary's University, Addis Ababa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
