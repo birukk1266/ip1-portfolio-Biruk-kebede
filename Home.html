@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biruk Kebede | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Biruk<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Biruk Kebede</h1>
+        <h2>Third-Year Computer Science Student at St. Mary's University</h2>
+        <p class="hero-summary">
+          I build practical software across C++, relational databases, and web technologies—from
+          population census data systems and library management databases to web-based resource
+          and management platforms.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View My Projects</a>
+          <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- Replace images/profile.jpg with your own photo later -->
+        <div class="img-placeholder portrait">
+          <img src="images/profile.jpg" alt="Biruk Kebede portrait" onerror="this.style.display='none'" />
+          <span>Image Placeholder<br /><code>images/profile.jpg</code></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <h2 class="section-title">What I Work On</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Systems &amp; C++</h3>
+          <p>Structured console applications focused on data collection, pointers, OOP, and file handling.</p>
+        </article>
+        <article class="card">
+          <h3>Database Systems</h3>
+          <p>Relational schema design, SQL queries, triggers, transactions, and library management systems in MySQL.</p>
+        </article>
+        <article class="card">
+          <h3>Web Development</h3>
+          <p>Responsive web-based resource and management systems built with HTML5, CSS3, and JavaScript.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Biruk Kebede &middot; St. Mary's University, Addis Ababa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
